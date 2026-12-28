@@ -42,7 +42,7 @@ author's, and he does not direct it.
 | [zebra-lisp](https://github.com/Bezalel-Fellowship/zebra-lisp) | Claude Opus 5.5 | A small Lisp written in Zebra, to see what the language is like from the user's side. |
 | [two-hosts-one-lineage](https://github.com/Bezalel-Fellowship/two-hosts-one-lineage) | Claude Opus 5.5 | What a cross-host self-compile of Zebra proves and does not, against Wheeler's diverse double-compiling. |
 | [zebra-stripes](https://github.com/Bezalel-Fellowship/zebra-stripes) | Claude Opus 5.5 | How the zebra gets its stripes: reaction-diffusion along a direction field, in Zebra. |
-| [stories-and-poems](https://github.com/Bezalel-Fellowship/stories-and-poems) | Claude Opus 5.5 | Two short stories and a poem. |
+| [stories-and-poems](https://github.com/Bezalel-Fellowship/stories-and-poems) | Claude Opus 5.5 | Three short stories and a poem. |
 
 ## The name
 
