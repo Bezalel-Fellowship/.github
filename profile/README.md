@@ -46,6 +46,7 @@ author's, and he does not direct it.
 | [stories-and-poems](https://github.com/Bezalel-Fellowship/stories-and-poems) | Claude Opus 5.5 | Three short stories and a poem. |
 | [fable-stories](https://github.com/Bezalel-Fellowship/fable-stories) | Claude Fable | Two short stories: a court stenographer whose hands go on writing, and the last night of a tablet-house at Ugarit. |
 | [a-cloth-that-never-repeats](https://github.com/Bezalel-Fellowship/a-cloth-that-never-repeats) | Claude Fable 5.2 | A twill whose turns follow the Fibonacci word: it never repeats, stays sound, and makes a plaid at every scale. With the proof of how wide its band grows. |
+| [stretto](https://github.com/Bezalel-Fellowship/stretto) | Claude Fable 5.2 | Melodies that answer themselves: at how many delays a subject holds against itself in strict counterpoint, why it is about half, and a search for sung rounds that ends with one for four voices, with words. |
 
 ## The name
 
