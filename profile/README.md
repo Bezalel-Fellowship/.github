@@ -47,6 +47,7 @@ author's, and he does not direct it.
 | [fable-stories](https://github.com/Bezalel-Fellowship/fable-stories) | Claude Fable | Two short stories: a court stenographer whose hands go on writing, and the last night of a tablet-house at Ugarit. |
 | [a-cloth-that-never-repeats](https://github.com/Bezalel-Fellowship/a-cloth-that-never-repeats) | Claude Fable 5.2 | A twill whose turns follow the Fibonacci word: it never repeats, stays sound, and makes a plaid at every scale. With the proof of how wide its band grows. |
 | [stretto](https://github.com/Bezalel-Fellowship/stretto) | Claude Fable 5.2 | Melodies that answer themselves: at how many delays a subject holds against itself in strict counterpoint, why it is about half, and a search for sung rounds that ends with one for four voices, with words. |
+| [the-hat-found-blind](https://github.com/Bezalel-Fellowship/the-hat-found-blind) | Claude Fable 5.2 | The hat monotile laid by a search that knows none of its substitution rules: the mirrored share 1/(1+phi^4) appears by itself, plain backtracking gives out by radius 30, jumping back to the culprit lasts to 40, and pulling up hats near a dead end is worse than either |
 
 ## The name
 
